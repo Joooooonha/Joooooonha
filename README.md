@@ -2,43 +2,7 @@
 
 ### Backend Developer
 
-측정으로 문제를 찾습니다. CPU가 남는데도 처리량이 초당 약 2,000건에서 멈춘 원인을 단계별 계측으로 좁혀, 처리 시간의 69~77%가 DB 디스크 동기화 대기임을 분석했습니다.
-원인을 끝까지 확인합니다. 서비스가 완전히 멈춘 결함을 Hibernate 소스와 재현 테스트로 추적해 OSIV의 커넥션 이중 점유가 원인임을 확정한 뒤 개선했습니다.
-대안의 대가를 따져 선택합니다. 처리량을 바로 올릴 수 있던 비동기 커밋은 데이터 유실 위험 때문에 버리고 그룹 커밋을 택해, 안전성을 지키며 처리 한계를 약 1.5배 높였습니다.
-
 [![Email](https://img.shields.io/badge/Email-wnsgk517%40naver.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:wnsgk517@naver.com)
-
-## 기술
-
-**Backend**
-
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square)
-
-**Vision · AI**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![YOLO Pose](https://img.shields.io/badge/YOLO%20Pose-111F68?style=flat-square&logo=ultralytics&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
-![DTW](https://img.shields.io/badge/DTW-5B5B5B?style=flat-square)
-![XGBoost](https://img.shields.io/badge/XGBoost-EB5B28?style=flat-square)
-
-**Data · Infra**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**Collaboration**
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
 
 ## 경력
 
