@@ -18,7 +18,7 @@
 
 ## 대표 프로젝트
 
-### [ODO — Dance Analyzer](https://github.com/Joooooonha/ODO) — 춤 영상 비교 서비스
+### [ODO](https://github.com/Joooooonha/ODO) — 춤 영상 비교 서비스
 
 `2025.03–현재` · 개인 프로젝트 · [서비스](https://odostudio.site)
 
